@@ -1,0 +1,14 @@
+[pipe]
+name=42 42
+length=43
+diameter=43
+under_repair=0
+created=1
+
+[cs]
+name=32
+workshop_count=32
+working_workshop_count=32
+station_class=32
+created=1
+
